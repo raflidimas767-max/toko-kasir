@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistem Toko & Kasir Dimas</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Toko Dimas & Kasir</h1>
+
+      <!-- Bagian Stok Barang -->
+      <div class="card">
+        <h2>Manajemen Stok</h2>
+        <div id="stok-container">
+          <input type="text" id="nama-barang" placeholder="Nama Barang" />
+          <input type="number" id="harga-barang" placeholder="Harga (Rp)" />
+          <input type="number" id="jumlah-stok" placeholder="Jumlah Stok" />
+          <button id="tambah-barang-btn">Tambah ke Stok</button>
+        </div>
+        <ul id="daftar-stok">
+          <!-- Stok barang akan muncul di sini -->
+        </ul>
+      </div>
+
+      <!-- Bagian Kasir (Sistem Transaksi) -->
+      <div class="card kasir-card">
+        <h2>Kasir / Transaksi</h2>
+        <div id="transaksi-container">
+          <select id="pilih-barang">
+            <option value="" disabled selected>Pilih Barang</option>
+            <!-- Pilihan barang akan diisi via JS -->
+          </select>
+          <input type="number" id="jumlah-beli" placeholder="Jumlah" />
+          <button id="tambah-transaksi-btn">Tambah Transaksi</button>
+        </div>
+        <ul id="daftar-transaksi">
+          <!-- Daftar belanja akan muncul di sini -->
+        </ul>
+        <div id="total-container">
+          <h3>Total Belanja: Rp<span id="total-harga">0</span></h3>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
